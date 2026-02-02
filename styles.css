@@ -1,0 +1,15 @@
+* {box-sizing: border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+body{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ffe6f0,#fff6e6)}
+.container{width:100%;max-width:940px;padding:40px;text-align:center}
+h1{margin:0 0 28px;color:#6b1026;font-size:2rem}
+.playground{position:relative;height:360px;border-radius:12px;background:rgba(255,255,255,0.85);box-shadow:0 8px 30px rgba(107,16,38,0.12);overflow:hidden;margin:0 auto;max-width:90vw}
+.btn{position:absolute;padding:18px 36px;font-size:1.25rem;border-radius:10px;border:0;cursor:pointer;user-select:none;transition:left 160ms ease, top 160ms ease, transform 200ms ease, width 160ms ease, height 160ms ease}
+.yes{background:#ff3b6b;color:white}
+.no{background:#1f6feb;color:white}
+/* Make buttons look nicer on small screens */
+@media (max-width:480px){
+  h1{font-size:1.2rem}
+  .playground{height:260px}
+  .btn{padding:14px 24px;font-size:1rem}
+}
